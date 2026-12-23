@@ -1,1 +1,1 @@
-# game-lsp-database
+# video-game-localization-database
